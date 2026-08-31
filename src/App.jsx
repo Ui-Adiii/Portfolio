@@ -9,6 +9,7 @@ import React from "react";
 import SmoothScroll from "./components/SmoothScroll";
 import ScrollTop from "./components/ScrollTop";
 import CertificateCom from "./pages/CertificateCom";
+import { Analytics } from '@vercel/analytics/react';
 
 
 const App = () => {
@@ -30,7 +31,7 @@ const App = () => {
         </Routes>
       </div>
             </SmoothScroll>
-
+      <Analytics />
     </>
   );
 };
